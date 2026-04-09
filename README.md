@@ -15,6 +15,13 @@ psql postgresql://postgres:postgres@localhost:5432/bionic_crm -f database/001_in
 psql postgresql://postgres:postgres@localhost:5432/bionic_crm -f database/seeds/dev_seed.sql
 ```
 
+> Se você não tiver `createdb/psql` instalado localmente, use:
+> ```bash
+> make db-up
+> make db-init
+> make db-seed
+> ```
+
 ### 3) Variáveis de ambiente
 ```bash
 cp backend/.env.example backend/.env
